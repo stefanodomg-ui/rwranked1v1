@@ -1,0 +1,35 @@
+{
+  "map": "ranked_1v1_islands",
+  "title": "海岛链",
+  "type": "岛链海军",
+  "size_tiles": [
+    84,
+    60
+  ],
+  "symmetry": "rot",
+  "resource_pools": 8,
+  "spawns": [
+    [
+      11,
+      11
+    ],
+    [
+      72,
+      48
+    ]
+  ],
+  "material_cells": {
+    "H": 996,
+    "E": 2486,
+    "G": 1394,
+    "D": 164
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    1371
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}

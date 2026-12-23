@@ -1,0 +1,33 @@
+{
+  "map": "ranked_1v1_volcano",
+  "title": "火山裂谷",
+  "type": "熔岩裂谷双桥",
+  "size_tiles": [
+    76,
+    56
+  ],
+  "symmetry": "x",
+  "resource_pools": 8,
+  "spawns": [
+    [
+      9,
+      27
+    ],
+    [
+      66,
+      27
+    ]
+  ],
+  "material_cells": {
+    "T": 3638,
+    "L": 618
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    1415
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}

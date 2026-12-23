@@ -1,0 +1,35 @@
+{
+  "map": "ranked_1v1_north_south",
+  "title": "南北三桥",
+  "type": "上下三桥",
+  "size_tiles": [
+    56,
+    80
+  ],
+  "symmetry": "y",
+  "resource_pools": 8,
+  "spawns": [
+    [
+      27,
+      8
+    ],
+    [
+      27,
+      71
+    ]
+  ],
+  "material_cells": {
+    "G": 3142,
+    "D": 1010,
+    "H": 164,
+    "W": 164
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    2743
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}

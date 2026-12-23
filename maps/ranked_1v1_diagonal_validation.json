@@ -1,0 +1,34 @@
+{
+  "map": "ranked_1v1_diagonal",
+  "title": "斜向决战",
+  "type": "斜向旋转",
+  "size_tiles": [
+    72,
+    72
+  ],
+  "symmetry": "rot",
+  "resource_pools": 8,
+  "spawns": [
+    [
+      10,
+      10
+    ],
+    [
+      61,
+      61
+    ]
+  ],
+  "material_cells": {
+    "D": 1564,
+    "G": 2906,
+    "M": 714
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    1920
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}

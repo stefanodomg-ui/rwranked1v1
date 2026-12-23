@@ -1,0 +1,33 @@
+{
+  "map": "ranked_1v1_rich_rush",
+  "title": "富矿中心",
+  "type": "中心富矿小图",
+  "size_tiles": [
+    64,
+    44
+  ],
+  "symmetry": "x",
+  "resource_pools": 12,
+  "spawns": [
+    [
+      7,
+      21
+    ],
+    [
+      56,
+      21
+    ]
+  ],
+  "material_cells": {
+    "G": 1902,
+    "D": 914
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    1320
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}

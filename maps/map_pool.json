@@ -1,0 +1,223 @@
+{
+  "mode": "1v1",
+  "count": 18,
+  "in_game_load_tested": false,
+  "maps": [
+    {
+      "name": "ranked_1v1_crossing",
+      "title": "十字交叉",
+      "type": "十字四象限",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_crossing.tmx",
+      "preview": "ranked_1v1_crossing_preview.png"
+    },
+    {
+      "name": "ranked_1v1_prairie",
+      "title": "草原环路",
+      "type": "环形路",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_prairie.tmx",
+      "preview": "ranked_1v1_prairie_preview.png"
+    },
+    {
+      "name": "ranked_1v1_desert",
+      "title": "沙漠绿洲",
+      "type": "绿洲链",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_desert.tmx",
+      "preview": "ranked_1v1_desert_preview.png"
+    },
+    {
+      "name": "ranked_1v1_snowfield",
+      "title": "雪原冰湖",
+      "type": "冰湖绕行",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_snowfield.tmx",
+      "preview": "ranked_1v1_snowfield_preview.png"
+    },
+    {
+      "name": "ranked_1v1_volcano",
+      "title": "火山裂谷",
+      "type": "熔岩裂谷双桥",
+      "size": [
+        76,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_volcano.tmx",
+      "preview": "ranked_1v1_volcano_preview.png"
+    },
+    {
+      "name": "ranked_1v1_islands",
+      "title": "海岛链",
+      "type": "岛链海军",
+      "size": [
+        84,
+        60
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_islands.tmx",
+      "preview": "ranked_1v1_islands_preview.png"
+    },
+    {
+      "name": "ranked_1v1_river",
+      "title": "河弯双桥",
+      "type": "S河弯",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_river.tmx",
+      "preview": "ranked_1v1_river_preview.png"
+    },
+    {
+      "name": "ranked_1v1_canyon",
+      "title": "峡谷S弯",
+      "type": "S弯峡谷",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_canyon.tmx",
+      "preview": "ranked_1v1_canyon_preview.png"
+    },
+    {
+      "name": "ranked_1v1_forest",
+      "title": "森林迷宫",
+      "type": "迷宫走廊",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_forest.tmx",
+      "preview": "ranked_1v1_forest_preview.png"
+    },
+    {
+      "name": "ranked_1v1_city",
+      "title": "城市街区",
+      "type": "街区网格",
+      "size": [
+        76,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_city.tmx",
+      "preview": "ranked_1v1_city_preview.png"
+    },
+    {
+      "name": "ranked_1v1_wetland",
+      "title": "沼泽水网",
+      "type": "浅滩水网",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_wetland.tmx",
+      "preview": "ranked_1v1_wetland_preview.png"
+    },
+    {
+      "name": "ranked_1v1_highland",
+      "title": "高地台阶",
+      "type": "同心台阶",
+      "size": [
+        80,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_highland.tmx",
+      "preview": "ranked_1v1_highland_preview.png"
+    },
+    {
+      "name": "ranked_1v1_twin_lanes",
+      "title": "双路攻防",
+      "type": "双隘口",
+      "size": [
+        84,
+        56
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_twin_lanes.tmx",
+      "preview": "ranked_1v1_twin_lanes_preview.png"
+    },
+    {
+      "name": "ranked_1v1_single_lane",
+      "title": "单路决战",
+      "type": "单隘口",
+      "size": [
+        72,
+        48
+      ],
+      "resource_pools": 6,
+      "file": "ranked_1v1_single_lane.tmx",
+      "preview": "ranked_1v1_single_lane_preview.png"
+    },
+    {
+      "name": "ranked_1v1_rich_rush",
+      "title": "富矿中心",
+      "type": "中心富矿小图",
+      "size": [
+        64,
+        44
+      ],
+      "resource_pools": 12,
+      "file": "ranked_1v1_rich_rush.tmx",
+      "preview": "ranked_1v1_rich_rush_preview.png"
+    },
+    {
+      "name": "ranked_1v1_poor_macro",
+      "title": "贫矿边角",
+      "type": "边角矿大图",
+      "size": [
+        96,
+        64
+      ],
+      "resource_pools": 4,
+      "file": "ranked_1v1_poor_macro.tmx",
+      "preview": "ranked_1v1_poor_macro_preview.png"
+    },
+    {
+      "name": "ranked_1v1_north_south",
+      "title": "南北三桥",
+      "type": "上下三桥",
+      "size": [
+        56,
+        80
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_north_south.tmx",
+      "preview": "ranked_1v1_north_south_preview.png"
+    },
+    {
+      "name": "ranked_1v1_diagonal",
+      "title": "斜向决战",
+      "type": "斜向旋转",
+      "size": [
+        72,
+        72
+      ],
+      "resource_pools": 8,
+      "file": "ranked_1v1_diagonal.tmx",
+      "preview": "ranked_1v1_diagonal_preview.png"
+    }
+  ]
+}

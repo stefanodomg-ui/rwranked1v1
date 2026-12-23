@@ -1,0 +1,33 @@
+{
+  "map": "ranked_1v1_prairie",
+  "title": "草原环路",
+  "type": "环形路",
+  "size_tiles": [
+    80,
+    56
+  ],
+  "symmetry": "x",
+  "resource_pools": 8,
+  "spawns": [
+    [
+      8,
+      27
+    ],
+    [
+      71,
+      27
+    ]
+  ],
+  "material_cells": {
+    "G": 3464,
+    "D": 1016
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    1344
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}

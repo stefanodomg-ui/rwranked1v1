@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<map version="1.0" tiledversion="2017.07.26" orientation="orthogonal" renderorder="right-down" width="80" height="56" tilewidth="20" tileheight="20" nextobjectid="2">
+ <tileset firstgid="1" source="terrain/Long Grass.tsx" />
+ <tileset firstgid="51" source="terrain/Dirt.tsx" />
+ <tileset firstgid="61" source="terrain/Sand.tsx" />
+ <tileset firstgid="103" source="terrain/Stone.tsx" />
+ <tileset firstgid="139" source="terrain/Snow.tsx" />
+ <tileset firstgid="219" source="terrain/Ice.tsx" />
+ <tileset firstgid="229" source="terrain/Mountain.tsx" />
+ <tileset firstgid="264" source="terrain/Lava.tsx" />
+ <tileset firstgid="279" source="terrain/Water.tsx" />
+ <tileset firstgid="280" source="terrain/Shallow Water.tsx" />
+ <tileset firstgid="286" source="terrain/Deep Water.tsx" />
+ <tileset firstgid="287" source="ridges/LongGrass Dirt - Flat.tsx" />
+ <tileset firstgid="308" source="ridges/Sand LandGrass - Flat.tsx" />
+ <tileset firstgid="329" source="ridges/Sand Dirt - Flat.tsx" />
+ <tileset firstgid="350" source="ridges/Stone Sand - Flat.tsx" />
+ <tileset firstgid="371" source="ridges/Snow Dirt - Flat.tsx" />
+ <tileset firstgid="392" source="ridges/Mountain LongGrass - Flat.tsx" />
+ <tileset firstgid="413" source="ridges/Mountain Sand - Flat.tsx" />
+ <tileset firstgid="434" source="ridges/Mountain Snow - Flat.tsx" />
+ <tileset firstgid="455" source="ridges/Mountain Dirt - Flat.tsx" />
+ <tileset firstgid="476" source="ridges/Mountain Stone - Flat.tsx" />
+ <tileset firstgid="497" source="ridges/LongGrass ShallowWater - Flat.tsx" />
+ <tileset firstgid="518" source="ridges/Sand ShallowWater - Flat.tsx" />
+ <tileset firstgid="539" source="ridges/ShallowWater Water - Flat.tsx" />
+ <tileset firstgid="560" source="ridges/Water DeepWater - Flat.tsx" />
+ <tileset firstgid="581" source="ridges/Stone Lava - Ridge.tsx" />
+ <tileset firstgid="596" source="decoration.tsx" />
+ <tileset firstgid="631" source="misc.tsx" />
+ <tileset firstgid="649" source="units.tsx" />
+ <layer name="Ground" width="80" height="56">
+  <data encoding="base64" compression="gzip">
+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
+</data>
+ </layer>
+ <layer name="Items" width="80" height="56">
+  <data encoding="base64" compression="gzip">
+H4sIAAAAAAACA+3aSw6DIBQFUMOm+29TW/ddFmAZNFR5cE7CxIFcPwm56DQBAFCypJjnpl2vJDPtPc9DPnbM47TDsy7NHeXdO+eclzyuK3nfFa9h7VyluaO45ez3PB5prLkBAPi9K7TUaSL2lB57xZ5dQa8AAAC9Vfb/9tbInbuWOfXTRb9ln/XqbrTwnX+rDP79inOvaq59I+5H11z7RtyPrrlu248GiOOZXBM6W0/ZAAC28gE6Om8zAEYAAA==
+</data>
+ </layer>
+ <layer name="Units" width="80" height="56">
+  <data encoding="base64" compression="gzip">
+H4sIAAAAAAACA+3RsQ0AIAwDwcjj0zAODcNRhxGiu87ly1UAAAAAAAAAAAAAAABMsNP3ypy287Xc+BsAAACAGR5rSBICAEYAAA==
+</data>
+ </layer>
+ <objectgroup name="Triggers">
+  <object id="1" name="map_info" x="760" y="540" width="80" height="40">
+   <properties>
+    <property name="type" value="skirmish" />
+    <property name="name" value="ranked_1v1_desert" />
+   </properties>
+  </object>
+ </objectgroup>
+</map>

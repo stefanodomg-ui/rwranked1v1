@@ -1,0 +1,33 @@
+{
+  "map": "ranked_1v1_poor_macro",
+  "title": "贫矿边角",
+  "type": "边角矿大图",
+  "size_tiles": [
+    96,
+    64
+  ],
+  "symmetry": "x",
+  "resource_pools": 4,
+  "spawns": [
+    [
+      10,
+      31
+    ],
+    [
+      85,
+      31
+    ]
+  ],
+  "material_cells": {
+    "G": 5158,
+    "D": 986
+  },
+  "land_connected": true,
+  "preview_px": [
+    1920,
+    1280
+  ],
+  "in_game_load_tested": false,
+  "preview_used_local_game_tiles": true,
+  "preview_resource_pools_original_misc_tiles": true
+}
